@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mac Miller — GO:OD AM</title>
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="stage">
+    <div class="tilt" id="tilt">
+      <div class="poster" id="poster" role="img" aria-label="Mac Miller GO:OD AM poster">
+
+        <!-- Color Fill 1 -->
+        <div class="layer bg" data-depth="0"></div>
+
+        <!-- MAC MILLER (text + stroke) -->
+        <img class="layer title" data-depth="0.25" src="/assets/mac-miller.png" alt="" draggable="false">
+
+        <!-- GO:OD AM -->
+        <img class="layer subtitle" data-depth="0.35" src="/assets/goodam.png" alt="" draggable="false">
+
+        <!-- MAC group (bottom → top: Dithering, Star 1, Stippling)
+             No data-depth on the children: they ride with the face so they stay registered -->
+        <div class="layer face" id="face" data-depth="0.6">
+          <img class="dither" src="/assets/dithering.png" alt="" draggable="false">
+          <img class="star" id="star" src="/assets/star.png" alt="" draggable="false">
+          <img class="stipple" id="stipple" src="/assets/strippling.png" alt="" draggable="false">
+        </div>
+
+        <!-- de119d1a… texture + Black & White 1 (screen) -->
+        <img class="layer texture" src="/assets/texture.png" alt="" draggable="false" aria-hidden="true">
+      </div>
+    </div>
+
+    <p class="hint" id="hint">Move your cursor · click the face</p>
+    <div class="asset-error" id="assetError" hidden></div>
+  </main>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
